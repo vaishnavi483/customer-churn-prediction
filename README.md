@@ -4,7 +4,7 @@ Predict which telecom customers are likely to leave, so a business can step in b
 
 This project covers the full machine learning workflow: exploring the data, comparing several models, training a final pipeline, and serving predictions through an interactive **Streamlit** web app.
 
-**Live demo:** [Try the app here](https://YOUR-APP-NAME.streamlit.app)
+**Live demo:** [Try the app here](https://customer-churn-prediction-159.streamlit.app/)
 
 ---
 
